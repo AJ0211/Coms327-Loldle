@@ -1,0 +1,22 @@
+id, name, cost, combine cost, primary stat, secondary stat, on hit, crit, usually built first
+0, blade of the ruined king, 3200, 725, ad, as, yes, no, yes
+1, bloodthirster, 3400, 600, ad, lifesteal, no, yes, no
+2, essence reaver, 2900, 300, ad, ah, no, yes, yes
+3, guardian angel, 3200, 800, ad, armor, no, no, no
+4, guinsoos rageblade, 3000, 1025, ad, ap, yes, no, no
+5, immortal shieldbow, 3000, 625, ad, lifesteal, no, yes, no
+6, infinity edge, 3300, 525, ad, damage, no, yes, no
+7, kraken slayer, 3000, 400, ad, as, yes, yes, yes
+8, lord dominiks regards, 3000, 950, ad, ap, np, yes, no
+9, maw of malmortius, 2800, 275, ad, mr, no, no, no
+10, mercurial scimitar, 3000, 225, ad, mr, no, no, no
+11, mortal reminder, 3000, 150, ad, ap, no, yes, no
+12, navori quickblades, 3300, 300, ad, ah, no, yes, no
+13, phantom dancer, 2800, 800, ad, as, no, yes, no
+14, rapid firecannon, 3000, 850, ad, as, no, yes, no
+15, runnans hurricane, 2800, 1000, ad, as, yes, yes, no
+16, statikk shiv, 2900, 300, ad, as, no, yes, yes
+17, stormrazor, 3100, 500, ad, as, no, yes, yes
+18, terminus, 3000, 300, ad, as, yes, no, no
+19, the collector, 3100, 625, ad, ap, no, yes, no
+20, wits end, 2800, 900, mr, as, yes, no, no

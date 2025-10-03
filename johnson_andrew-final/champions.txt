@@ -1,0 +1,32 @@
+id, name, gender, position, position2, species, resource, range type, region, release year
+0, aatrox, male, top, na, darkin, manaless, melee, runeterra, 2013
+1, ahri, female, mid, na, vasayan, mana, ranged, ionia, 2011
+2, akali, female, mid, top, human, energy, melee, ionia, 2010
+3, akshan, male, mid, na, human, mana, ranged, shurima, 2021
+4, alistar, male, support, na, minotaur, mana, melee, runeterra, 2009
+5, amumu, male, jungle, na, yordle, mana, melee, shurima, 2009
+6, anivia, female, mid, na, god, mana, ranged, freljord, 2009
+7, annie, female, mid, na, human, mana, ranged, noxus, 2009
+8, aphelios, male, bot, na, human, mana, ranged, targon, 2019
+9, ashe, female, bot, support, human, mana, ranged, freljord, 2009
+10, aurelion sol, male, mid, na, celestial, mana, ranged, runeterra, 2016
+11, azir, male, mid, na, god, mana, ranged, shurima, 2014
+12, bard, male, support, na, celestial, mana, ranged, runeterra, 2015
+13, belveth, female, jungle, na, void-being, manaless, melee, void, 2022
+14, blitzcrank, other, support, na, golem, mana, melee, zaun, 2009
+15, brand, male, jungle, support, human, mana, ranged, freljord, 2011
+16, braum, male, support, na, human, mana, melee, freljord, 2014
+17, briar, female, jungle, na, golem, health, melee, noxus, 2023
+18, caitlyn, female, bot, na, human, mana, ranged, piltover, 2011
+19, camille, female, top, na, cyborg, mana, melee, piltover, 2016
+20, cassiopeia, female, mid, na, human, mana, ranged, noxus, 2010
+21, chogath, male, top, na, void-being, mana, melee, void, 2009
+22, corki, male, mid, na, yordle, mana, ranged, piltover, 2009
+23, darius, male, top, na, human, mana, melee, noxus, 2012
+24, diana, female, jungle, mid, aspect, mana, melee, targon, 2012
+25, dr mundo, male, top, na, human, health, melee, zaun, 2009
+26, draven, male, bot, na, human, mana, ranged, noxus, 2012
+27, ekko, male, jungle, mid, human, mana, melee, zaun, 2015
+28, elise, female, jungle, na, human, mana, melee, noxus, 2012
+29, evelynn, female, jungle, na, demon, mana, melee, runeterra, 2009
+30, ezreal, male, bot, human, mana, ranged, piltover, 2010

@@ -1,0 +1,13 @@
+4/19 3:02pm: project creation;
+4/19 5:02pm: I got the comparison of names to work as well as checking if the input by the user is valid
+4/19 5:27pm: The user can now know if the guess they had was the correct gender
+
+4/20 9:47am: I got the correct parts and incorrect parts of the guesses to show up but now I need to add a feature where they move down
+4/20 1:17pm: The program now works and will output all matching similarites the guess has to the correct answer
+4/20 1:20pm: starting work on an ai that the player can try and challenge
+
+4/21 5:51pm: I got the program to put the most recent guess on the top and moving all other guesses down 1
+4/21 6:28pm: when starting the items portion i noticed that moving the guessed champions down after the 3rd guess it doesnt work as intended
+4/21 6:47pm: I fixed the issue by changing the index that the printing starts at as well as the location that it prints
+4/21 6:55pm: the fix worked but some data is not removing correctly and the printing is off
+4/21 7:14pm: I fixed the printing of champions to the screen as well as adding the ability to quit the game early
